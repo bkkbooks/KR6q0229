@@ -21,7 +21,7 @@ editions:
 - short: J
 assets:
   parts:
-  - {seq: 0, filename: KR6q0229_000.yaml, hash: 'sha256:d8a544c36b8a6be92971551f80fceee7bdbd08fe3edf92f3fd91d5a42fb21d59'}
+  - {seq: 0, filename: KR6q0229_000.yaml, hash: 'sha256:43c1304018436542510bf021dc695645733550760311a6cc68e0feb5dd3e5078'}
   - {seq: 1, filename: KR6q0229_001.yaml, hash: 'sha256:5df452586dc95fec4cf2f2785bb044589f769c629071c03718b324a4a50226d0'}
   - {seq: 2, filename: KR6q0229_002.yaml, hash: 'sha256:4885205514432fe65e99bdc6ed0e9092443b9ac6c6224cd482dcc6c0c7b74e3b'}
   - {seq: 3, filename: KR6q0229_003.yaml, hash: 'sha256:22bce0c6a68ac1f6cbc5f549587a1fa6b6b1c2d66396665c932e1c626d2f8afc'}
@@ -35,7 +35,7 @@ assets:
   - {seq: 11, filename: KR6q0229_011.yaml, hash: 'sha256:32f29c5cbad1cea2dc0872ea5027dcb5d81fc3d3a8d83853905a017f701a2950'}
   - {seq: 12, filename: KR6q0229_012.yaml, hash: 'sha256:8b411d4fe7e097081fa02ccfdd7e3498718e3c4e9986342f55e1fd0550835377'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6q0229_000.markers.yaml, hash: 'sha256:ad6eaa7a21e1e57c30789a54551d1e6bf04918fd05c0b805bdb81ecf452e8752'}
+  - {seq: 0, role: markers, filename: assets/KR6q0229_000.markers.yaml, hash: 'sha256:204120b241f62ef40c8186adb5fa4cbb4c705a250de3250d47ca916e32e37874'}
   - {seq: 1, role: markers, filename: assets/KR6q0229_001.markers.yaml, hash: 'sha256:8aca164aabe79b2db0075c26bc9229f5f3043c013a69ad7b1e6fc2e6d4083883'}
   - {seq: 2, role: markers, filename: assets/KR6q0229_002.markers.yaml, hash: 'sha256:e6794129ad7c682ac490975cd32aa9e3614d884f0ed94a5f487584194ae08548'}
   - {seq: 3, role: markers, filename: assets/KR6q0229_003.markers.yaml, hash: 'sha256:3bd91bf965461e2b60424d51318e313e9494fc4c6a8b777038d269b2b66722ba'}
@@ -53,7 +53,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0229_J_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 序
@@ -63,7 +63,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0229_J_000-mulu-2
     span:
-    - front
+    - body
     - 0
     - 0
   label: 王錫命序
@@ -73,7 +73,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0229_J_000-mulu-3
     span:
-    - front
+    - body
     - 609
     - 609
   label: 李柏敬序
@@ -83,7 +83,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0229_J_000-mulu-4
     span:
-    - front
+    - body
     - 849
     - 849
   label: 目錄
@@ -9619,7 +9619,7 @@ table_of_contents:
   label: 嘉興煙雨樓
   type: mulu
   level: 1
-hash: sha256:0f373485020339704fcd3675e139ac414c2e09909f3151517e1b57bde14bd01a
+hash: sha256:1201da1972973a182e180896d53323bbe0bdb20bbbd7817a6c476f5447f915d1
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
